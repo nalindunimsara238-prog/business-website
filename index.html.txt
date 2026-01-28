@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Business</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>My Business</h1>
+    <p>Quality Service You Can Trust</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Services</a>
+    <a href="#">Contact</a>
+</nav>
+
+<section>
+    <h2>Welcome</h2>
+    <p>We provide professional business solutions.</p>
+</section>
+
+<footer>
+    <p>© 2026 My Business</p>
+</footer>
+
+</body>
+</html>
